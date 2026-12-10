@@ -22,6 +22,21 @@ FILES = [
         "299 Polish words, 336 pronunciations from Wiktionary (CC BY-SA 4.0); each row links its entry",
     ),
     (
+        "probe-spanish.csv",
+        HUB + "/ramp-up/probe-spanish.csv",
+        "222 Spanish words, 600 pronunciations from Wiktionary (CC BY-SA 4.0); each row links its entry",
+    ),
+    (
+        "probe-turkish.csv",
+        HUB + "/ramp-up/probe-turkish.csv",
+        "175 Turkish words, 197 pronunciations from Wiktionary (CC BY-SA 4.0); each row links its entry",
+    ),
+    (
+        "probe-german.csv",
+        HUB + "/ramp-up/probe-german.csv",
+        "192 German words, 266 pronunciations from Wiktionary (CC BY-SA 4.0); each row links its entry",
+    ),
+    (
         "pan-tadeusz.txt",
         "https://wolnelektury.pl/media/book/txt/pan-tadeusz.txt",
         "Adam Mickiewicz, Pan Tadeusz, from Wolne Lektury; the text is in the public domain",
