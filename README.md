@@ -11,7 +11,7 @@ This repository is your workspace for the engineering ramp-up of the **Linguisti
 2. When you see a terminal at the bottom of the window, type `ls` and press Enter. You should see these names, perhaps in another order:
 
    ```
-   README.md  ai-log.md  data  get_data.py  labbook.md  requirements.txt  week1
+   README.md  ai-log.md  data  get_data.py  labbook.md  requirements.txt  week1  week2  week3  week4
    ```
 
 3. Next time, open the **same** codespace from <https://github.com/codespaces>. Do not create a new one: a new
@@ -21,7 +21,7 @@ This repository is your workspace for the engineering ramp-up of the **Linguisti
 
 | Path | What it is |
 | --- | --- |
-| `week1/` | Scripts for week E1. Later weeks add their own folders. |
+| `week1/` … `week4/` | One folder for each week of the ramp-up. |
 | `data/` | Downloaded by `get_data.py`. Not kept in Git: the data belongs to its sources. |
 | `labbook.md` | Your short weekly entry. The course's labs end the same way. |
 | `ai-log.md` | Three lines a week about how you used an AI assistant. |
