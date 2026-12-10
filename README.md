@@ -8,7 +8,7 @@ This repository is your workspace for the engineering ramp-up of the **Linguisti
 
 1. On GitHub, open this repository, press **Code**, then **Codespaces**, then **Create codespace on main**.
    The first start takes a few minutes. It installs Python's tools and downloads the data.
-2. When you see a terminal at the bottom of the window, type `ls` and press Enter. You should see:
+2. When you see a terminal at the bottom of the window, type `ls` and press Enter. You should see these names, perhaps in another order:
 
    ```
    README.md  ai-log.md  data  get_data.py  labbook.md  requirements.txt  week1
