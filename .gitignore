@@ -1,0 +1,11 @@
+# Data is downloaded by get_data.py and never committed.
+data/
+
+# Made by Python and pytest.
+__pycache__/
+.pytest_cache/
+
+# Sound files from week E4.
+*.wav
+
+.DS_Store

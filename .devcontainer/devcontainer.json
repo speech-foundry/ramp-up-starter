@@ -1,0 +1,20 @@
+{
+  // The machine every student works on in the engineering ramp-up of the Linguistic Engineering Lab.
+  // Python 3.12 on Debian Linux, with pytest and the eSpeak NG speech synthesiser (used in week E4).
+  "name": "LEL ramp-up",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends espeak-ng && pip install --user -r requirements.txt && python get_data.py",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": {
+        // The ramp-up runs in "Explain only" mode: an assistant may explain, but it writes no code.
+        // These two settings switch off inline code suggestions and the chat panel in this machine.
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": { "*": false },
+        "files.encoding": "utf8",
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  }
+}
