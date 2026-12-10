@@ -19,7 +19,7 @@ FILES = [
     (
         "probe-polish.csv",
         HUB + "/ramp-up/probe-polish.csv",
-        "300 Polish words with their pronunciations from Wiktionary (CC BY-SA 4.0); each row links its entry",
+        "299 Polish words, 336 pronunciations from Wiktionary (CC BY-SA 4.0); each row links its entry",
     ),
     (
         "pan-tadeusz.txt",
